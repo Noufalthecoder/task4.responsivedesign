@@ -1,0 +1,97 @@
+/* ===== DESKTOP STYLES ===== */
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.page-header {
+  background: #333;
+  color: #fff;
+  padding: 10px 20px;
+  text-align: center;
+}
+
+/* This is our desktop navigation */
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav li {
+  display: inline-block; /* This makes them side-by-side */
+  margin: 0 15px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* This is the main problem! A fixed-width container */
+.container {
+  width: 960px; /* This will break on mobile! */
+  margin: 20px auto; /* This centers the 960px container */
+  overflow: hidden; /* This contains the floated children */
+}
+
+/* This is our desktop layout */
+.main-content {
+  width: 640px; /* A fixed width column */
+  float: left; /* Puts it on the left */
+  padding: 20px;
+  background: #fff;
+}
+
+.sidebar {
+  width: 300px; /* A fixed width column */
+  float: right; /* Puts it on the right */
+  padding: 20px;
+  background: #ddd;
+}
+
+/* This makes sure our images are too big! */
+img {
+  width: 100%;
+}
+
+.page-footer {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: #fff;
+  margin-top: 20px;
+}/* ===== MOBILE STYLES ===== */
+/* ===== MOBILE STLES ===== */
+@media (max-width: 768px) {
+
+    /* All of our new mobile-only rules will go in here! */
+    .container {
+      width: 100%; /* Change fixed width to be 100% flexible */
+    }
+
+    .main-content,
+    .sidebar {
+      width: 100%;  /* Make each column take up the full screen width */
+      float: none;    /* Stop them from being side-by-side */
+    }
+
+    nav li {
+      h1 {
+  font-size: 2.2rem; /* Make the main title a bit smaller */
+}
+
+h2 {
+  font-size: 1.8rem; /* Make the subheading smaller */
+}
+      display: block;  /* Makes each link its own full line */
+      margin: 10px 0;  /* Adds some space between them */
+      text-align: center; /* Makes them look nice and centered */
+    }
+
+}
